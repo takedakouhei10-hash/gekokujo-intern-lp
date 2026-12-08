@@ -2,15 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gekokujo-intern-lp.vercel.app/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://gekokujo-intern-lp.vercel.app/blog/</loc>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://gekokujo-intern-lp.vercel.app/blog/2026-12-08-sapporo-long-term-internship-how-to-choose.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://gekokujo-intern-lp.vercel.app/blog/2026-10-16-entry-sheet-numbers-sales-internship.html</loc>
